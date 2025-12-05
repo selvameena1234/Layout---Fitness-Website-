@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="programs.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="logo">
+            <img src="fitness logo.png" alt="logo">
+        </div>
+
+
+        <nav class="menu">
+            <a class="active" href="home.html">Home</a>
+            <a href="programs.html">Programs</a>
+            <a href="tracking.html">Tracking</a>
+            <a href="subscriptions.html">Subscriptions</a>
+            <a href="blogs.html">Blogs</a>
+            <a href="contact.html">Contact us</a>
+        </nav>
+
+
+        <div class="search-box">
+            <input type="text" placeholder="Search programs">
+            <span class="search-icon">🔍</span>
+        </div>
+
+
+        <div class="icons">
+            <img src="image.avif" id="profileBtn" class="profile-img">
+
+            <div id="accountPanel" class="account-panel">
+                <h3>My Accounts</h3>
+                <ul>
+                    <li><a href="account.html"> Account Information</a></li>
+                    <li><a href="my program.html">My Program</a></li>
+                    <li><a href="password.html">password Manager</a></li>
+                    
+                    <li><a href="logout.html">Logout</a></li>
+
+                </ul>
+            </div>
+
+
+            <a href="whishlist.html">
+<a href="whishlist.html">        <img src="heart.png" alt="new"></a>
+<div class="notification">
+    <img src="bell.jpg" id="bellBtn" class="bell-icon">
+</div>
+
+
+<div id="messageBox" class="message-box">
+    <h2>Program Notification Messages</h2>
+
+    <p><strong>1. New program Available</strong></p>
+
+    <p>New program Alert!</p>
+
+    <p>
+        Advanced fitneswellness Techniques is now live. 
+        Start learning the latest in worldwide and user flows today.
+    </p>
+</div>
+
+        </div>
+
+    </header>
+
+    <br><br>
+
+
+    <div class="main-container">
+
+        <aside class="sidebar">
+            <div class="filter-header">
+                <i class="fas fa-filter"></i>
+                <h2>Filter Categories</h2>
+            </div>
+            <div class="sidebar-image">
+                <img src="fit.jpg" alt="Texture">
+            </div>
+        </aside>
+
+        <main class="content-area">
+            <div class="card-grid">
+
+                <div class="card" data-id="HIIT-001" data-name="HIIT Fitness" data-price="Rupees:2500/Month"
+                    data-image-path="hit.jpg">
+                    <div class="card-img-container">
+                        <img src="hit.jpg" alt="HIIT Fitness">
+                        <div class="wishlist-icon">
+                            <button class="heart-btn" onclick="toggleWishlist(this)">
+                                <img src="heart.png" alt="new"></button>
+
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3>HIIT Fitness</h3>
+                        <p class="duration">6 weeks</p>
+                        <p class="frequency">Daily 1hour session</p>
+                        <p class="trainer">Trainer : Thompson</p>
+                        <p class="price">Rupees:2500/Month</p>
+                        <button class="subscribe-btn">Subscribe</button>
+                    </div>
+                </div>
+
+                <div class="card" data-id="Personal Training-002" data-name="Personal Training"
+                    data-price="Rupees:2500/Month" data-image-path="hit.jpg">
+                    <div class="card-img-container">
+                        <img src="personal.avif" alt="Personal Training">
+                        <div class="wishlist-icon">
+                            <button class="heart-btn" onclick="toggleWishlist(this)">
+
+                                <img src="heart.png" alt="new"></button>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Personal training</h3>
+                        <p class="duration">6 weeks</p>
+                        <p class="frequency">Daily 1hour session</p>
+                        <p class="trainer">Trainer :Martine</p>
+                        <p class="price">Rupees:2500/Month</p>
+                        <button class="subscribe-btn">Subscribe</button>
+                    </div>
+                </div>
+
+                <div class="card" data-id="Corporate wellness-003" data-name="Corporate wellness"
+                    data-price="Rupees:2500/Month" data-image-path="hit.jpg">
+                    <div class="card-img-container">
+                        <img src="corporate.jpg" alt="Corporate Wellness">
+                        <div class="wishlist-icon">
+                            <button class="heart-btn" onclick="toggleWishlist(this)">
+
+                                <img src="heart.png" alt="new"></button>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Corporate wellness</h3>
+                        <p class="duration">6 weeks</p>
+                        <p class="frequency">Daily 1hour session</p>
+                        <p class="trainer">Trainer :Catherine</p>
+                        <p class="price">Rupees:2500/Month</p>
+                        <button class="subscribe-btn">Subscribe</button>
+                    </div>
+                </div>
+
+            </div>
+            <br><br>
+            <br><br>
+            <br><br>
+
+            <main class="content-area1">
+                <div class="card-grid">
+
+                    <div class="card" data-id="Nutrition Program-004" data-name="Nugrition Program"
+                        data-price="Rupees:2500/Month" data-image-path="hit.jpg">
+                        <div class="card-img-container">
+                            <img src="nutrition.jpg" alt="HIIT Fitness">
+                            <div class="wishlist-icon">
+                                <button class="heart-btn" onclick="toggleWishlist(this)">
+
+                                    <img src="heart.png" alt="new">
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Nutrition Program</h3>
+                            <p class="duration">6 weeks</p>
+                            <p class="frequency">Daily 1hour session</p>
+                            <p class="trainer">Trainer : David</p>
+                            <p class="price">Rupees:2500/Month</p>
+                            <button class="subscribe-btn">Subscribe</button>
+                        </div>
+                    </div>
+
+                    <div class="card" data-id="Cardio Program-005" data-name="Cardio Program"
+                        data-price="Rupees:2500/Month" data-image-path="hit.jpg">
+                        <div class="card-img-container">
+                            <img src="cardio.avif" alt="Personal Training">
+                            <div class="wishlist-icon">
+                                <button class="heart-btn" onclick="toggleWishlist(this)">
+
+                                    <img src="heart.png" alt="new">
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h3> Cardio Program</h3>
+                            <p class="duration">6 weeks</p>
+                            <p class="frequency">Daily 1hour session</p>
+                            <p class="trainer">Trainer :Catherine</p>
+                            <p class="price">Rupees:2500/Month</p>
+                            <button class="subscribe-btn">Subscribe</button>
+                        </div>
+                    </div>
+
+                    <div class="card" data-id="Healthcare Program-006" data-name="Healthcare Program"
+                        data-price="Rupees:2500/Month" data-image-path="hit.jpg">
+                        <div class="card-img-container">
+                            <img src="health care.jpg" alt="Corporate Wellness">
+                            <div class="wishlist-icon">
+                                <button class="heart-btn" onclick="toggleWishlist(this)">
+
+                                    <img src="heart.png" alt="new">
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Healthcare Program</h3>
+                            <p class="duration">6 weeks</p>
+                            <p class="frequency">Daily 1hour session</p>
+                            <p class="trainer">Trainer :Andrew</p>
+                            <p class="price">Rupees:2500/Month</p>
+                            <button class="subscribe-btn">Subscribe</button>
+                        </div>
+                    </div>
+
+                </div>
+                <br><br>
+                <br><br>
+                <br><br>
+
+                <main class="content-area3">
+                    <div class="card-grid">
+
+                        <div class="card" data-id="Weightloss Program-007" data-name="Weightloss Program"
+                            data-price="Rupees:2500/Month" data-image-path="hit.jpg">
+                            <div class="card-img-container">
+                                <img src="weight loss.jpg" alt=" Weightloss Program">
+                                <div class="wishlist-icon">
+                                    <button class="heart-btn" onclick="toggleWishlist(this)">
+
+                                        <img src="heart.png" alt="new">
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h3>Weightloss Program</h3>
+                                <p class="duration">6 weeks</p>
+                                <p class="frequency">Daily 1hour session</p>
+                                <p class="trainer">Trainer : Thompson</p>
+                                <p class="price">Rupees:2500/Month</p>
+                                <button class="subscribe-btn">Subscribe</button>
+                            </div>
+                        </div>
+
+                        <div class="card" data-id="Strength Training-008" data-name="Strength Training"
+                            data-price="Rupees:2500/Month" data-image-path="hit.jpg">
+                            <div class="card-img-container">
+                                <img src="strength.jpg" alt="Personal Training">
+                                <div class="wishlist-icon">
+                                    <button class="heart-btn" onclick="toggleWishlist(this)">
+
+                                        <img src="heart.png" alt="new">
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h3>Strength Training</h3>
+                                <p class="duration">6 weeks</p>
+                                <p class="frequency">Daily 1hour session</p>
+                                <p class="trainer">Trainer :Stew</p>
+                                <p class="price">Rupees:2500/Month</p>
+                                <button class="subscribe-btn">Subscribe</button>
+                            </div>
+                        </div>
+
+                        <div class="card" data-id="Yoga and Meditations-009" data-name="Strength Training"
+                            data-price="Rupees:2500/Month" data-image-path="hit.jpg">
+                            <div class="card-img-container">
+                                <img src="yoga.jpg" alt="Corporate Wellness">
+                                <div class="wishlist-icon">
+                                    <button class="heart-btn" onclick="toggleWishlist(this)">
+
+                                        <img src="heart.png" alt="new">
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <h3>Yoga and Meditation</h3>
+                                <p class="duration">6 weeks</p>
+                                <p class="frequency">Daily 1hour session</p>
+                                <p class="trainer">Trainer :Thomson</p>
+                                <p class="price">Rupees:2500/Month</p>
+                                <button class="subscribe-btn">Subscribe</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </main>
+    </div>
+    </main>
+    </div>
+
+    </main>
+
+    </div>
+    <br><br>
+
+    <script>
+        let profileBtn = document.getElementById("profileBtn");
+        let accountPanel = document.getElementById("accountPanel");
+
+        profileBtn.onclick = () => {
+            if (accountPanel.style.display === "block") {
+                accountPanel.style.display = "none";
+            } else {
+                accountPanel.style.display = "block";
+            }
+        };
+
+    </script>
+
+    <script>
+        function toggleWishlist(button) {
+            const card = button.closest('.card');
+            const heartImg = button.querySelector('.heart-icon');
+
+            const courseData = {
+                id: card.getAttribute('data-id'),
+                name: card.getAttribute('data-name'),
+                price: card.getAttribute('data-price'),
+                image: card.getAttribute('data-image-path')
+            };
+
+            let currentList = JSON.parse(localStorage.getItem('myFitnessWishlist')) || [];
+
+            const existingIndex = currentList.findIndex(item => item.id === courseData.id);
+
+            if (existingIndex === -1) {
+                currentList.push(courseData);
+                if (heartImg) { 
+                    heartImg.src = 'heart-filled.png';
+                }
+                console.log(`[WISHLIST] Added: ${courseData.name}`);
+            } else {
+                currentList.splice(existingIndex, 1);
+                if (heartImg) {
+                    heartImg.src = 'heart.png';
+                }
+                console.log(`[WISHLIST] Removed: ${courseData.name}`);
+            }
+
+            localStorage.setItem('myFitnessWishlist', JSON.stringify(currentList));
+        }
+    </script>
+    <script>
+    document.getElementById("bellBtn").addEventListener("click", function () {
+    let box = document.getElementById("messageBox");
+
+    if (box.style.display === "none") {
+        box.style.display = "block"; 
+    } else {
+        box.style.display = "none";   
+    }
+});
+</script>
+
+    <footer class="fitness-footer">
+        <div class="footer-content">
+            <div class="footer-col logo-col">
+                <div class="logo-placeholder">
+                    <img src="fitness logo.png" alt="Fitness Center Logo">
+                </div>
+            </div>
+<script></script>
+            <div class="footer-col">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="#">Who We Are</a></li>
+                    <li><a href="#">Our Mission</a></li>
+                    <li><a href="#">How It Works</a></li>
+                    <li><a href="#">Success</a></li>
+                    <li><a href="#">Courses</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Browse</a></li>
+                    <li><a href="#">Packages</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Support</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Feature</h3>
+                <ul>
+                    <li><a href="#">HIIT</a></li>
+                    <li><a href="#">Strength Yoga</a></li>
+                    <li><a href="#">Cardio</a></li>
+                    <li><a href="#">Cycling</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h3>Contact & Social</h3>
+                <p>123 saik Street, Chennai, TN</p>
+                <p>+91-7867980-688</p>
+                <p>Fitness@Fitnesscenter.com</p>
+            </div>
+
+            <div class="footer-col media-col">
+                <img src="fit.jpg" alt="Gym Equipment" class="footer-img">
+
+                <div class="social-section">
+                    <h4>Follow Us On :</h4>
+                    <div class="social-icons">
+                        <a href="#"><img src="youtube black.png"></a>
+                        <a href="#"><img src="google black.png"></i></a>
+                        <a href="#"><img src="fb black.jpg"></i></a>
+                        <a href="#"><img src="twitter black.png"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Fitness center. All rights reserved.</p>
+            <p class="terms">Terms & Conditions | Privacy Policy</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

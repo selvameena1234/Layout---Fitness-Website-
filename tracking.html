@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="tracking.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    
+    <div class="logo">
+        <img src="fitness logo.png" alt="logo">
+    </div>
+
+
+    <nav class="menu">
+        <a class="active" href="home.html">Home</a>
+        <a href="programs.html">Programs</a>
+        <a href="tracking.html">Tracking</a>
+        <a href="subscriptions.html">Subscriptions</a>
+        <a href="blogs.html">Blogs</a>
+        <a href="contact.html">Contact us</a>
+    </nav>
+
+  <div class="search-box">
+        <input type="text" placeholder="Search programs">
+        <span class="search-icon">🔍</span>
+    </div>
+
+ <div class="icons">
+            <img src="image.avif" id="profileBtn" class="profile-img">
+
+            <div id="accountPanel" class="account-panel">
+                <h3>My Accounts</h3>
+                <ul>
+                    <li><a href="account.html"> Account Information</a></li>
+                    <li><a href="my program.html">My Program</a></li>
+                    <li><a href="password.html">password Manager</a></li>
+                    
+                    <li><a href="logout.html">Logout</a></li>
+
+                </ul>
+            </div>
+
+
+
+
+
+<a href="whishlist.html">
+<a href="whishlist.html">        <img src="heart.png" alt="new"></a>
+<div class="notification">
+    <img src="bell.jpg" id="bellBtn" class="bell-icon">
+</div>
+
+<div id="messageBox" class="message-box">
+    <h2>Program Notification Messages</h2>
+
+    <p><strong>1. New program Available</strong></p>
+
+    <p>New program Alert!</p>
+
+    <p>
+        Advanced fitneswellness Techniques is now live. 
+        Start learning the latest in worldwide and user flows today.
+    </p>
+</div>
+
+        </div>
+
+    </header>
+
+    <br><br>
+
+<script>
+        let profileBtn = document.getElementById("profileBtn");
+        let accountPanel = document.getElementById("accountPanel");
+
+        profileBtn.onclick = () => {
+            if (accountPanel.style.display === "block") {
+                accountPanel.style.display = "none";
+            } else {
+                accountPanel.style.display = "block";
+            }
+        };
+
+    </script>
+
+<script>
+    document.getElementById("bellBtn").addEventListener("click", function () {
+    let box = document.getElementById("messageBox");
+
+    if (box.style.display === "none") {
+        box.style.display = "block";   
+    } else {
+        box.style.display = "none";  
+    }
+});
+
+
+</script>
+
+<h1>Weekly progress tracking</h1>
+
+<div class="image-container">
+    <img src="blog img.jpg" alt="Weekly Progress Image">
+</div>
+
+<div class="options">
+
+    <label class="option">
+        <input type="radio" name="feature">
+       <a href="daily.html"> Daily Guided Workouts</a>
+    </label>
+
+    <label class="option">
+        <input type="radio" name="feature">
+        <a href="nutrition.html"> Nutrition & Meal Plans</a>
+    </label>
+
+    <label class="option">
+        <input type="radio" name="feature" checked>
+        Weekly Progress Tracking
+    </label>
+
+    <label class="option">
+        <input type="radio" name="feature">
+        Expert Tips & Coaching
+    </label>
+
+    <label class="option">
+        <input type="radio" name="feature">
+       <a href="motivation.html"> Motivational Challenges</a>
+    </label>
+
+</div>
+<br><br>
+
+
+<div class="wrapper">
+
+    <div class="left-section">
+
+        <h1>Weekly Progress Tracking</h1>
+<br><br>
+<br><br>
+
+        <h2>Initial Assessment & Goal Setting</h2>
+<br><br>
+<br><br>
+
+        <ul class="checklist">
+            <li>Baseline fitness test (strength, endurance, flexibility)</li>
+            <li>Body measurements (weight, BMI, waist/hip ratio)</li>
+            <li>Personalized goal setup (e.g., lose 5kg in 4 weeks)</li>
+        </ul>
+<br><br>
+<br><br>
+
+        <h2>Performance Milestones</h2>
+<br><br>
+<br><br>
+
+        <ul class="checklist">
+            <li>7-day streaks</li>
+            <li>New personal records (e.g., 30-min HIIT without stopping)</li>
+            <li>Nutrition adherence for 5 consecutive days</li>
+        </ul>
+
+    </div>
+<br><br>
+<br><br>
+
+    <div class="right-section">
+
+        <h1 class="progress-title">WEEKLY PROGRESS</h1>
+<br><br>
+<br><br>
+
+        <div class="progress-boxes">
+
+            <div class="box">
+                <span class="icon">🏋️</span>
+                <p class="label">Weight</p>
+                <p class="value">-0.4 kg</p>
+            </div>
+<br><br>
+
+            <div class="box">
+                <span class="icon">✔</span>
+                <p class="label">Workouts</p>
+                <p class="value">5/7</p>
+            </div>
+
+            <div class="box">
+                <span class="icon">👣</span>
+                <p class="label">Steps</p>
+                <p class="value">56,700</p>
+            </div>
+
+            <div class="box">
+                <span class="icon">🔥</span>
+                <p class="label">Calories</p>
+                <p class="value">12,320</p>
+            </div>
+
+        </div>
+
+        <img src="chart.jpg" class="chart-img">
+
+    </div>
+
+</div>
+<footer class="fitness-footer">
+        <div class="footer-content">
+            <div class="footer-col logo-col">
+                <div class="logo-placeholder">
+                    <img src="fitness logo.png" alt="Fitness Center Logo">
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="#">Who We Are</a></li>
+                    <li><a href="#">Our Mission</a></li>
+                    <li><a href="#">How It Works</a></li>
+                    <li><a href="#">Success</a></li>
+                    <li><a href="#">Courses</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Browse</a></li>
+                    <li><a href="#">Packages</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Support</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Feature</h3>
+                <ul>
+                    <li><a href="#">HIIT</a></li>
+                    <li><a href="#">Strength Yoga</a></li>
+                    <li><a href="#">Cardio</a></li>
+                    <li><a href="#">Cycling</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h3>Contact & Social</h3>
+                <p>123 saik Street, Chennai, TN</p>
+                <p>+91-7867980-688</p>
+                <p>Fitness@Fitnesscenter.com</p>
+            </div>
+
+            <div class="footer-col media-col">
+                <img src="follow img.jpg" alt="Gym Equipment" class="footer-img">
+                
+                <div class="social-section">
+                    <h4>Follow Us On :</h4>
+                    <div class="social-icons">
+                        <a href="#"><img src="youtube black.png"></a>
+                        <a href="#"><img src="google black.png"></i></a>
+                        <a href="#"><img src="fb black.jpg"></i></a>
+                        <a href="#"><img src="twitter black.png"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Fitness center. All rights reserved.</p>
+            <p class="terms">Terms & Conditions | Privacy Policy</p>
+        </div>
+    </footer>
+
+</body>
+</html>

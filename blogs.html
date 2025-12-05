@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="blogs.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+   <div class="logo">
+        <img src="fitness logo.png" alt="logo">
+    </div>
+
+    
+    <nav class="menu">
+        <a class="active" href="home.html">Home</a>
+        <a href="programs.html">Programs</a>
+        <a href="tracking.html">Tracking</a>
+        <a href="subscriptions.html">Subscriptions</a>
+        <a href="blogs.html">Blogs</a>
+        <a href="contact.html">Contact us</a>
+    </nav>
+
+    
+    <div class="search-box">
+        <input type="text" placeholder="Search programs">
+        <span class="search-icon">🔍</span>
+    </div>
+
+    
+    <div class="icons">
+            <img src="image.avif" id="profileBtn" class="profile-img">
+
+            <div id="accountPanel" class="account-panel">
+                <h3>My Accounts</h3>
+                <ul>
+                    <li><a href="account.html"> Account Information</a></li>
+                    <li><a href="my program.html">My Program</a></li>
+                    <li><a href="password.html">password Manager</a></li>
+                    
+                    <li><a href="logout.html">Logout</a></li>
+
+                </ul>
+            </div>
+
+<a href="whishlist.html">        <img src="heart.png" alt="new"></a>
+
+<div class="notification">
+    <img src="bell.jpg" id="bellBtn" class="bell-icon">
+
+</div>                <div id="messageBox" class="message-box">
+    <h2>Program Notification Messages</h2>
+
+    <p><strong>1. New program Available</strong></p>
+
+    <p>New program Alert!</p>
+
+    <p>
+        Advanced fitneswellness Techniques is now live. 
+        Start learning the latest in worldwide and user flows today.
+    </p>
+</div>
+
+        </div>
+
+
+        
+    </div>
+
+</header>
+
+<br><br>
+
+
+<section class="blog-section">
+
+    <h1 class="title">Our Fitnees Blogs</h1>
+    <br><br>
+    <p class="subtitle">Fitness & Health Insights</p>
+    <br><br>
+
+    <div class="blog-container">
+
+
+        <div class="blog-image">
+            <img src="fruits.jpg" alt="Healthy Foods">
+        </div>
+
+
+        <div class="blog-content">
+
+            <h2>Top 5 Nutrition Tips for Faster Recovery</h2>
+            <br><br>
+            <p>
+                Fuel your body the right way! Learn how balanced meals and proper
+                hydration can speed up recovery and support muscle growth.
+            </p>
+
+            <br><br>
+
+            <h2>10-Minute Workouts for Busy Professionals</h2>
+            <p>
+                No time? No problem. Try these short, high-impact routines you can do
+                anywhere to burn calories and boost stamina.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<br><br>
+
+<section class="blog-section">
+
+    <h2 class="top-title">
+        Tips, guides, and motivation to keep you moving strong.
+    </h2>
+    <br><br>
+        <br><br>
+
+
+    <p class="sub-title">
+        How to Use Wearables to Improve Performance
+    </p>
+    <br><br>
+
+    <div class="blog-container">
+
+
+        <div class="blog-image">
+            <img src="blog img.jpg" alt="Fitness Wearable">
+        </div>
+
+       <div class="blog-content">
+
+            <h2 class="blog-heading">
+                Top 5 Fitness Apps to Track Your Progress in 2025”
+            </h2>
+
+            <p class="blog-text">
+                1. From tracking heart rate to sleep cycles, discover how wearables 
+                can help maximize your training efficiency.
+            </p>
+
+            <br>
+    <br><br>
+
+            <p class="blog-text">
+                2. Tracking your progress helps you stay accountable and visualize 
+                your journey. Even small improvements like an extra rep or faster 
+                mile can be powerful motivators.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<br><br>
+<script>
+    
+    let profileBtn = document.getElementById("profileBtn");
+let accountPanel = document.getElementById("accountPanel");
+
+profileBtn.onclick = () => {
+    if (accountPanel.style.display === "block") {
+        accountPanel.style.display = "none";
+    } else {
+        accountPanel.style.display = "block";
+    }
+};
+</script>
+<script>
+    document.getElementById("bellBtn").addEventListener("click", function () {
+    let box = document.getElementById("messageBox");
+
+    if (box.style.display === "none") {
+        box.style.display = "block";  
+    } else {
+        box.style.display = "none";    
+    }
+});
+</script>
+ <footer class="fitness-footer">
+        <div class="footer-content">
+            <div class="footer-col logo-col">
+                <div class="logo-placeholder">
+                    <img src="fitness logo.png" alt="Fitness Center Logo">
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="#">Who We Are</a></li>
+                    <li><a href="#">Our Mission</a></li>
+                    <li><a href="#">How It Works</a></li>
+                    <li><a href="#">Success</a></li>
+                    <li><a href="#">Courses</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Browse</a></li>
+                    <li><a href="#">Packages</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Support</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Feature</h3>
+                <ul>
+                    <li><a href="#">HIIT</a></li>
+                    <li><a href="#">Strength Yoga</a></li>
+                    <li><a href="#">Cardio</a></li>
+                    <li><a href="#">Cycling</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h3>Contact & Social</h3>
+                <p>123 saik Street, Chennai, TN</p>
+                <p>+91-7867980-688</p>
+                <p>Fitness@Fitnesscenter.com</p>
+            </div>
+
+            <div class="footer-col media-col">
+                <img src="fit.jpg" alt="Gym Equipment" class="footer-img">
+                
+                <div class="social-section">
+                    <h4>Follow Us On :</h4>
+                    <div class="social-icons">
+                        <a href="#"><img src="google black.png"></a>
+                        <a href="#"><img src="youtube black.png"></a>
+                        <a href="#"><img src="fb black.jpg"></a>
+                        <a href="#"><img src="twitter black.png"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Fitness center. All rights reserved.</p>
+            <p class="terms">Terms & Conditions | Privacy Policy</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+
+

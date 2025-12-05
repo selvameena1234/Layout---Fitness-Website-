@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="account.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+   <div class="logo">
+        <img src="fitness logo.png" alt="logo">
+    </div>
+
+    
+    <nav class="menu">
+        <a class="active" href="home.html">Home</a>
+        <a href="programs.html">Programs</a>
+        <a href="tracking.html">Tracking</a>
+        <a href="subscriptions.html">Subscriptions</a>
+        <a href="blogs.html">Blogs</a>
+        <a href="contact.html">Contact us</a>
+    </nav>
+
+    
+    <div class="search-box">
+        <input type="text" placeholder="Search programs">
+        <span class="search-icon">🔍</span>
+    </div>
+
+    
+    <div class="icons">
+            <img src="image.avif" id="profileBtn" class="profile-img">
+
+            <div id="accountPanel" class="account-panel">
+                <h3>My Accounts</h3>
+                <ul>
+                    <li><a href="account.html"> Account Information</a></li>
+                    <li><a href="my program.html">My Program</a></li>
+                    <li><a href="password.html">password Manager</a></li>
+                    
+                    <li><a href="logout.html">Logout</a></li>
+
+                </ul>
+            </div>
+
+<a href="whishlist.html">
+        <img src="heart.png" alt="new"></a>
+<div class="notification">
+    <img src="bell.jpg" id="bellBtn" class="bell-icon">
+
+</div>                <div id="messageBox" class="message-box">
+    <h2>Program Notification Messages</h2>
+
+    <p><strong>1. New program Available</strong></p>
+
+    <p>New program Alert!</p>
+
+    <p>
+        Advanced fitneswellness Techniques is now live. 
+        Start learning the latest in worldwide and user flows today.
+    </p>
+</div>
+
+        </div>
+
+
+        
+    </div>
+
+</header>
+
+<br><br>
+
+
+<h1 class="title">My Account</h1>
+
+<div class="container">
+
+    <div class="sidebar">
+
+        <button class="active">Personal Information</button>
+        <button>My Program</button>
+        <button>Password Manager</button>
+        <button>Logout</button>
+
+    </div>
+
+    <div class="content">
+
+        <div class="profile-img">
+            <img src="image.avif" alt="User">
+        </div>
+
+        <div class="form-grid">
+
+            <div class="input-group">
+                <label>First Name</label>
+                <input type="text">
+            </div>
+
+            <div class="input-group">
+                <label>Last Name</label>
+                <input type="text">
+            </div>
+
+            <div class="input-group full">
+                <label>E-mail</label>
+                <input type="email" placeholder="Enter your e-mail">
+            </div>
+
+            <div class="input-group full">
+                <label>Phone</label>
+                <input type="text">
+            </div>
+
+            <div class="input-group full">
+                <label>Gender</label>
+                <input type="text">
+            </div>
+
+        </div>
+
+        <div class="btn-container">
+            <button class="update-btn">Update Change</button>
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<script>
+    document.getElementById("bellBtn").addEventListener("click", function () {
+    let box = document.getElementById("messageBox");
+
+    if (box.style.display === "none") {
+        box.style.display = "block";   
+    } else {
+        box.style.display = "none";    
+    }
+});
+</script>
+<footer class="fitness-footer">
+        <div class="footer-content">
+            <div class="footer-col logo-col">
+                <div class="logo-placeholder">
+                    <img src="fitness logo.png" alt="Fitness Center Logo">
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="#">Who We Are</a></li>
+                    <li><a href="#">Our Mission</a></li>
+                    <li><a href="#">How It Works</a></li>
+                    <li><a href="#">Success</a></li>
+                    <li><a href="#">Courses</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Browse</a></li>
+                    <li><a href="#">Packages</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Support</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Feature</h3>
+                <ul>
+                    <li><a href="#">HIIT</a></li>
+                    <li><a href="#">Strength Yoga</a></li>
+                    <li><a href="#">Cardio</a></li>
+                    <li><a href="#">Cycling</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h3>Contact & Social</h3>
+                <p>123 saik Street, Chennai, TN</p>
+                <p>+91-7867980-688</p>
+                <p>Fitness@Fitnesscenter.com</p>
+            </div>
+
+            <div class="footer-col media-col">
+                <img src="follow img.jpg" alt="Gym Equipment" class="footer-img">
+                
+                <div class="social-section">
+                    <h4>Follow Us On :</h4>
+                    <div class="social-icons">
+                        <a href="#"><img src="youtube black.png"></a>
+                        <a href="#"><img src="google black.png"></i></a>
+                        <a href="#"><img src="fb black.jpg"></i></a>
+                        <a href="#"><img src="twitter black.png"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Fitness center. All rights reserved.</p>
+            <p class="terms">Terms & Conditions | Privacy Policy</p>
+        </div>
+    </footer>
+    </body>
+    </html>

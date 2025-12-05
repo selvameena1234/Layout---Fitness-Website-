@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="subscription.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+
+    <div class="logo">
+        <img src="fitness logo.png" alt="logo">
+    </div>
+
+    
+    <nav class="menu">
+        <a class="active" href="home.html">Home</a>
+        <a href="programs.html">Programs</a>
+        <a href="tracking.html">Tracking</a>
+        <a href="subscriptions.html">Subscriptions</a>
+        <a href="blogs.html">Blogs</a>
+        <a href="contact.html">Contact us</a>
+    </nav>
+
+
+    <div class="search-box">
+        <input type="text" placeholder="Search programs">
+        <span class="search-icon">🔍</span>
+    </div>
+
+    
+    <div class="icons">
+            <img src="image.avif" id="profileBtn" class="profile-img">
+
+            <div id="accountPanel" class="account-panel">
+                <h3>My Accounts</h3>
+                <ul>
+                    <li><a href="account.html"> Account Information</a></li>
+                    <li><a href="my program.html">My Program</a></li>
+                    <li><a href="password.html">password Manager</a></li>
+                    
+                    <li><a href="logout.html">Logout</a></li>
+
+                </ul>
+            </div>
+
+
+
+
+
+<a href="whishlist.html">
+<a href="whishlist.html">        <img src="heart.png" alt="new"></a>
+<div class="notification">
+    <img src="bell.jpg" id="bellBtn" class="bell-icon">
+</div>
+
+<div id="messageBox" class="message-box">
+    <h2>Program Notification Messages</h2>
+
+    <p><strong>1. New program Available</strong></p>
+
+    <p>New program Alert!</p>
+
+    <p>
+        Advanced fitneswellness Techniques is now live. 
+        Start learning the latest in worldwide and user flows today.
+    </p>
+</div>
+
+        </div>
+
+    </header>
+
+    <br><br>
+    
+<script>
+        let profileBtn = document.getElementById("profileBtn");
+        let accountPanel = document.getElementById("accountPanel");
+
+        profileBtn.onclick = () => {
+            if (accountPanel.style.display === "block") {
+                accountPanel.style.display = "none";
+            } else {
+                accountPanel.style.display = "block";
+            }
+        };
+
+    </script>
+
+<script>
+    document.getElementById("bellBtn").addEventListener("click", function () {
+    let box = document.getElementById("messageBox");
+
+    if (box.style.display === "none") {
+        box.style.display = "block";   
+    } else {
+        box.style.display = "none";    
+    }
+});
+
+
+</script>
+
+    <section class="subscription-section">
+        <h1 class="page-title">Subscription</h1>
+        
+        <div class="pricing-container">
+            
+            <div class="pricing-card">
+                <h2 class="plan-name">Basic Plan</h2>
+                <div class="price">$7/Mon</div>
+                <div class="badge badge-dark">No Free Trial</div>
+                
+                <ul class="features-list">
+                    <li><i class="fas fa-check-circle icon-check"></i> Limited Access only</li>
+                    <li><i class="fas fa-times-circle icon-cross"></i> Group challenges</li>
+                    <li><i class="fas fa-times-circle icon-cross"></i> All Resources</li>
+                    <li><i class="fas fa-times-circle icon-cross"></i> Nutrition tracking</li>
+                    <li><i class="fas fa-times-circle icon-cross"></i> Trainer support</li>
+                </ul>
+
+                <div class="card-buttons">
+                    <button class="btn btn-primary">Subscribe Now</button>
+                    <button class="btn btn-outline">View detail</button>
+                </div>
+            </div>
+
+            <div class="pricing-card">
+                <h2 class="plan-name">Premium Plan</h2>
+                <div class="price price-blue">$39/Mon</div>
+                <div class="badge badge-blue">14 Days Free Trial</div>
+                
+                <ul class="features-list">
+                    <li><i class="fas fa-check-circle icon-check"></i> Access to advanced workouts</li>
+                    <li><i class="fas fa-check-circle icon-check"></i> Group challenges</li>
+                    <li><i class="fas fa-check-circle icon-check"></i> All Resources</li>
+                    <li><i class="fas fa-check-circle icon-check"></i> Nutrition tracking</li>
+                    <li><i class="fas fa-check-circle icon-check"></i> Trainer support</li>
+                </ul>
+
+                <div class="card-buttons">
+                    <button class="btn btn-primary">Subscribe Now</button>
+                    <button class="btn btn-outline">View detail</button>
+                </div>
+            </div>
+
+            <div class="pricing-card">
+                <h2 class="plan-name">Standard Plan</h2>
+                <div class="price price-red">$19/Mon</div>
+                <div class="badge badge-red">7 Days Free Trial</div>
+                <br><br>
+                                <br><br>
+
+                <ul class="features-list">
+                    <li><i class="fas fa-check-circle icon-check"></i> Access to advanced workouts</li>
+                    <li><i class="fas fa-check-circle icon-check"></i> Group challenges</li>
+                    <li><i class="fas fa-times-circle icon-cross"></i> All Resources</li>
+                    <li><i class="fas fa-times-circle icon-cross"></i> Nutrition tracking</li>
+                    <li><i class="fas fa-times-circle icon-cross"></i> Trainer support</li>
+                </ul>
+
+                <div class="card-buttons">
+                    <button class="btn btn-primary">Subscribe Now</button>
+                    <button class="btn btn-outline">View detail</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <br><br>
+                    <br><br>
+
+<div class="pricing-container">
+
+    <div class="plan-box">
+        <h2>Limited (Beginner only)</h2>
+
+        <div class="item">
+            <span class="check">✔</span> 10 Videos
+        </div>
+
+        <div class="item">
+            <span class="check">✔</span> Mobile Only
+        </div>
+
+        <div class="item">
+            <span class="check">✔</span> ₹199/month
+        </div>
+    </div>
+
+    <div class="plan-box">
+        <h2>Basic to Intermediate</h2>
+
+        <div class="item">
+            <span class="check">✔</span> 20+ Videos
+        </div>
+
+        <div class="item">
+            <span class="check">✔</span> Mobile Only
+        </div>
+
+        <div class="item">
+            <span class="check">✔</span> ₹499/month
+        </div>
+    </div>
+
+    <div class="plan-box">
+        <h2>Full Access (All levels)</h2>
+
+        <div class="item">
+            <span class="check">✔</span> 200+ HD Tutorials
+        </div>
+
+        <div class="item">
+            <span class="check">✔</span> Mobile + Web
+        </div>
+
+        <div class="item">
+            <span class="check">✔</span> ₹999/month
+        </div>
+    </div>
+
+</div>
+                <br><br>
+
+<br><br>
+    <footer class="fitness-footer">
+        <div class="footer-content">
+            <div class="footer-col logo-col">
+                <img src="fitness logo.png" alt="Fitness Center Logo">
+            </div>
+
+            <div class="footer-col"><h3>About Us</h3><ul><li>Who We Are</li><li>Our Mission</li><li>How It Works</li><li>Success</li><li>Courses</li></ul></div>
+            <div class="footer-col"><h3>Quick Links</h3><ul><li>Browse</li><li>Packages</li><li>Categories</li><li>Support</li><li>Blog</li></ul></div>
+            <div class="footer-col"><h3>Feature</h3><ul><li>HIIT</li><li>Strength Yoga</li><li>Cardio</li><li>Cycling</li></ul></div>
+            <div class="footer-col contact-col">
+                <h3>Contact & Social</h3>
+                <p>123 saik Street, Chennai, TN</p>
+                <p>+91-7867980-688</p>
+                <p>Fitness@Fitnesscenter.com</p>
+            </div>
+
+            <div class="footer-col media-col">
+                <img src="fit.jpg" alt="Gym Equipment" class="footer-img">
+                <div class="social-section">
+                    <h4>Follow Us On :</h4>
+                    <div class="social-icons">
+                        <a href="#"><img src="google black.png"></a>
+                        <a href="#"><img src="youtube black.png"></a>
+                        <a href="#"><img src="fb black.jpg"></a>
+                        <a href="#"><img src="twitter black.png"></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Fitness center. All rights reserved.</p>
+            <p class="terms">Terms & Conditions | Privacy Policy</p>
+        </div>
+    </footer>
+
+</body>
+</html>

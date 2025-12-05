@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="programs.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="logo">
+            <img src="fitness logo.png" alt="logo">
+        </div>
+
+
+        <nav class="menu">
+            <a class="active" href="home.html">Home</a>
+            <a href="programs.html">Programs</a>
+            <a href="tracking.html">Tracking</a>
+            <a href="subscriptions.html">Subscriptions</a>
+            <a href="blogs.html">Blogs</a>
+            <a href="contact.html">Contact us</a>
+        </nav>
+
+
+        <div class="search-box">
+            <input type="text" placeholder="Search programs">
+            <span class="search-icon">🔍</span>
+        </div>
+
+
+        
+        <div class="icons">
+            <img src="image.avif" id="profileBtn" class="profile-img">
+
+            <div id="accountPanel" class="account-panel">
+                <h3>My Accounts</h3>
+                <ul>
+                    <li><a href="account.html"> Account Information</a></li>
+                    <li><a href="my program.html">My Program</a></li>
+                    <li><a href="password.html">password Manager</a></li>
+                    
+                    <li><a href="logout.html">Logout</a></li>
+                    
+                </ul>
+            </div>
+
+            <a href="whishlist.html">
+<a href="whishlist.html">        <img src="heart.png" alt="new"></a>
+            <img src="bell.jpg" alt="new">
+
+
+        </div>
+
+    </header>
+
+    <br><br>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f7fb;
+}
+
+.navbar {
+    width: 100%;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    width: 150px;
+    height: auto;
+    border-radius: 50px;
+}
+
+.icons img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+}
+.regis{
+    padding: 10px 20px;
+    background-color: rgba(255, 255, 0, 0.944);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+    margin-left: 40px;
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    font-weight: 500;
+    
+}
+
+.menu a.active {
+    color: #ff3d2f;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    border: 2px solid #d3d3d3;
+    border-radius: 12px;
+    width: 300px;
+    padding: 10px 14px;
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 18px;
+}
+
+.search-icon {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.profile {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+}
+
+.heart, .bell {
+    font-size: 28px;
+    cursor: pointer;
+}
+.social-icons a img{
+    width: 30px;
+    height: 30px;
+}
+.account-panel {
+    position: absolute;
+    top: 90px;
+    right: 20px;
+    width: 330px;
+    background: #f2c400;
+    padding: 20px;
+    border-radius: 10px;
+    display: none;    
+    z-index: 9999;
+}
+.account-panel li a{
+    color:white
+}
+.account-panel h3 {
+    border-bottom: 2px solid #000;
+    padding-bottom: 10px;
+}
+
+.account-panel ul li {
+    background: black;
+    color: white;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.account-panel ul li a{
+    text-decoration: none;
+}
+
+ body {
+    margin: 0;
+    padding: 0;
+    background: #f6f9fb;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.title {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 40px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.card {
+    width: 70%;
+    margin: 40px auto;
+    background: white;
+    border-radius: 20px;
+    padding: 50px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0 10px 18px rgba(0,0,0,0.15);
+}
+
+.left {
+    width: 45%;
+}
+
+.plan-title {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.price {
+    font-size: 34px;
+    color: #0070ff;
+    margin-top: 20px;
+}
+
+.price span {
+    color: #444;
+}
+
+.progress-img {
+    width: 260px;
+    margin-top: 40px;
+}
+
+.right {
+    width: 45%;
+}
+
+.trial-btn {
+    background: #1e80ff;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.features {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.features li {
+    font-size: 20px;
+    margin-bottom: 20px;
+    position: relative;
+    padding-left: 40px;
+}
+
+.features li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #1dbf50;
+    font-size: 22px;
+}
+
+.start-container {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.start-btn {
+    background: #ff372f;
+    color: white;
+    font-size: 26px;
+    border: none;
+    padding: 18px 60px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-family: monospace;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+.start-btn:hover {
+    transform: scale(1.04);
+}
+.start-container a{
+    text-decoration: none;
+    color:white;
+}
+body {
+    margin: 0;
+    padding: 40px;
+    background: #f6f9fb;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+.left-section {
+    width: 50%;
+}
+
+.img-box img {
+    width: 100%;
+    height: 380px;
+    border-radius: 15px 15px 0 0;
+    object-fit: cover;
+}
+
+.red-box {
+    background: #ff3b30;
+    color: white;
+    padding: 35px;
+    border-radius: 0 0 15px 15px;
+}
+
+.red-box h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.duration {
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+.price {
+    font-size: 22px;
+    margin: 15px 0;
+}
+
+.trainer {
+    font-size: 20px;
+    margin-top: 25px;
+}
+
+.stars {
+    font-size: 35px;
+    margin-top: 20px;
+    color: #ffe96b;
+}
+
+.right-section {
+    width: 40%;
+}
+
+.right-section h1 {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.desc {
+    margin-top: 20px;
+    font-size: 18px;
+    line-height: 1.6;
+    width: 80%;
+}
+
+.include-title {
+    margin-top: 50px;
+    font-size: 26px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.features {
+    margin-top: 30px;
+    list-style: none;
+    padding: 0;
+    font-size: 20px;
+}
+
+.features li {
+    position: relative;
+    padding-left: 35px;
+    margin-bottom: 22px;
+}
+
+.features li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #1dbf50;
+    font-size: 24px;
+}
+.fitness-footer {
+    background-color: #f4f4f4; 
+    padding: 40px 50px 20px;
+    color: #000;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 150px; 
+    margin: 10px;
+}
+
+.logo-col {
+    flex: 0 0 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-placeholder img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #000; 
+}
+
+.footer-col h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+    color: #e63946; 
+}
+
+.contact-col p {
+    margin-bottom: 10px;
+    font-size: 1rem;
+    line-height: 1.4;
+    color: #333;
+}
+
+.media-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+.footer-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    background-color: #e0e0e0;
+}
+
+.social-section h4 {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.social-icons a {
+    color: #000;
+    font-size: 1.5rem;
+    transition: transform 0.2s;
+}
+
+.social-icons a:hover {
+    transform: scale(1.1);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.footer-bottom p {
+    margin-bottom: 5px;
+}
+
+.footer-bottom .terms {
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-col {
+        margin-bottom: 30px;
+        width: 100%;
+    }
+    
+    .logo-col {
+        margin-bottom: 20px;
+    }
+}
+.social-icons a img{
+    width: 30px;
+    height: 30px;
+}
+.account-panel {
+    position: absolute;
+    top: 90px;
+    right: 20px;
+    width: 330px;
+    background: #f2c400;
+    padding: 20px;
+    border-radius: 10px;
+    display: none;    
+    z-index: 9999;
+}
+.account-panel li a{
+    color:white
+}
+.account-panel h3 {
+    border-bottom: 2px solid #000;
+    padding-bottom: 10px;
+}
+
+.account-panel ul li {
+    background: black;
+    color: white;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.account-panel ul li a{
+    text-decoration: none;
+}
+
+
+
+    </style>
+    <script>
+        let profileBtn = document.getElementById("profileBtn");
+        let accountPanel = document.getElementById("accountPanel");
+
+        profileBtn.onclick = () => {
+            if (accountPanel.style.display === "block") {
+                accountPanel.style.display = "none";
+            } else {
+                accountPanel.style.display = "block";
+            }
+        };
+
+    </script>
+   
+<h1 class="title">My Program and subscription</h1>
+
+<div class="card">
+
+    <div class="left">
+
+        <h2 class="plan-title">Premium Plan</h2>
+
+        <h2 class="price">$39/<span>Mon</span></h2>
+
+        <img src="premium.jpg" class="progress-img" alt="Weekly Progress">
+
+    </div>
+
+    <div class="right">
+
+        <button class="trial-btn">14 Days Free Trail</button>
+
+        <ul class="features">
+            <li>Access to advanced workouts</li>
+            <li>Group challenges</li>
+            <li>All Resources</li>
+            <li>Nutrition tracking</li>
+            <li>Trainer support</li>
+        </ul>
+
+    </div>
+
+</div>
+
+<div class="start-container">
+    <button class="start-btn"><a href="programs.html">Start program</a></button>
+</div>
+<br><br>
+
+<div class="container">
+
+    <div class="left-section">
+
+        <div class="img-box">
+            <img src="weight.jpg" alt="Training Image">
+        </div>
+
+        <div class="red-box">
+
+            <h2>Weight loss program</h2>
+            <p class="duration">30 days Duration Period</p>
+            <p class="price">Rs.2,500/Month</p>
+
+            <p class="trainer">Trainer : Sofiya thompson</p>
+
+            <div class="stars">★★★★★</div>
+
+        </div>
+    </div>
+
+    <div class="right-section">
+
+        <h1>The weight loss Program - 2025</h1>
+
+        <p class="desc">
+            Shed fat, boost energy, and build lifelong healthy habits with our expertly designed 
+            Weight Loss Program. This plan is ideal for individuals aiming to burn calories 
+            efficiently, tone their body, and stay motivated throughout their journey.
+        </p>
+
+        <h2 class="include-title">Whats:Included</h2>
+
+        <ul class="features">
+            <li>Daily Guided Workouts</li>
+            <li>Nutrition & Meal Plans</li>
+            <li>Weekly Progress Tracking</li>
+            <li>Motivational Challenges</li>
+            <li>Expert Tips & Coaching</li>
+        </ul>
+
+    </div>
+
+</div>
+<br><br>
+<footer class="fitness-footer">
+        <div class="footer-content">
+            <div class="footer-col logo-col">
+                <div class="logo-placeholder">
+                    <img src="fitness logo.png" alt="Fitness Center Logo">
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="#">Who We Are</a></li>
+                    <li><a href="#">Our Mission</a></li>
+                    <li><a href="#">How It Works</a></li>
+                    <li><a href="#">Success</a></li>
+                    <li><a href="#">Courses</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Browse</a></li>
+                    <li><a href="#">Packages</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Support</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Feature</h3>
+                <ul>
+                    <li><a href="#">HIIT</a></li>
+                    <li><a href="#">Strength Yoga</a></li>
+                    <li><a href="#">Cardio</a></li>
+                    <li><a href="#">Cycling</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h3>Contact & Social</h3>
+                <p>123 saik Street, Chennai, TN</p>
+                <p>+91-7867980-688</p>
+                <p>Fitness@Fitnesscenter.com</p>
+            </div>
+
+            <div class="footer-col media-col">
+                <img src="fit.jpg" alt="Gym Equipment" class="footer-img">
+
+                <div class="social-section">
+                    <h4>Follow Us On :</h4>
+                    <div class="social-icons">
+                        <a href="#"><img src="youtube black.png"></a>
+                        <a href="#"><img src="google black.png"></i></a>
+                        <a href="#"><img src="fb black.jpg"></i></a>
+                        <a href="#"><img src="twitter black.png"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Fitness center. All rights reserved.</p>
+            <p class="terms">Terms & Conditions | Privacy Policy</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

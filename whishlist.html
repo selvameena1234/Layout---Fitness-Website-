@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wishlist Section</title>
+     <header class="navbar">
+
+        <div class="logo">
+            <img src="fitness logo.png" alt="logo">
+        </div>
+
+
+        <nav class="menu">
+            <a class="active" href="home.html">Home</a>
+            <a href="programs.html">Programs</a>
+            <a href="tracking.html">Tracking</a>
+            <a href="subscriptions.html">Subscriptions</a>
+            <a href="blogs.html">Blogs</a>
+            <a href="contact.html">Contact us</a>
+        </nav>
+
+
+        <div class="search-box">
+            <input type="text" placeholder="Search programs">
+            <span class="search-icon">🔍</span>
+        </div>
+
+
+        <div class="icons">
+            <img src="image.avif" id="profileBtn" class="profile-img">
+
+            <div id="accountPanel" class="account-panel">
+                <h3>My Accounts</h3>
+                <ul>
+                    <li><a href="account.html"> Account Information</a></li>
+                    <li><a href="my program.html">My Program</a></li>
+                    <li><a href="password.html">password Manager</a></li>
+                    
+                    <li><a href="logout.html">Logout</a></li>
+
+                </ul>
+            </div>
+
+
+
+
+
+<a href="whishlist.html">
+<a href="whishlist.html">        <img src="heart.png" alt="new"></a>
+<div class="notification">
+    <img src="bell.jpg" id="bellBtn" class="bell-icon">
+</div>
+
+<div id="messageBox" class="message-box">
+    <h2>Program Notification Messages</h2>
+
+    <p><strong>1. New program Available</strong></p>
+
+    <p>New program Alert!</p>
+
+    <p>
+        Advanced fitneswellness Techniques is now live. 
+        Start learning the latest in worldwide and user flows today.
+    </p>
+</div>
+
+        </div>
+
+    </header>
+
+    <br><br>
+
+
+<script>
+    document.getElementById("bellBtn").addEventListener("click", function () {
+    let box = document.getElementById("messageBox");
+
+    if (box.style.display === "none") {
+        box.style.display = "block";   // show message box
+    } else {
+        box.style.display = "none";    // hide on second click
+    }
+});
+
+</script>
+
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f7fb;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    width: 150px;
+    height: auto;
+    border-radius: 50px;
+}
+
+.icons img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+}
+.regis{
+    padding: 10px 20px;
+    background-color: rgba(255, 255, 0, 0.944);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.menu {
+    display: flex;
+    gap: 40px;
+    margin-left: 40px;
+}
+
+.menu a {
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    font-weight: 500;
+    
+}
+
+.menu a.active {
+    color: #ff3d2f;
+}
+
+/* SEARCH BAR */
+.search-box {
+    display: flex;
+    align-items: center;
+    border: 2px solid #d3d3d3;
+    border-radius: 12px;
+    width: 300px;
+    padding: 10px 14px;
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 18px;
+}
+
+.search-icon {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* ICONS RIGHT SIDE */
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.profile {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+}
+
+.heart, .bell {
+    font-size: 28px;
+    cursor: pointer;
+}
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 40px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 28px;
+            color: #000;
+        }
+
+        .wishlist-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: transparent;
+        }
+
+        .wishlist-header {
+            display: grid;
+            grid-template-columns: 1.5fr 2fr 1.5fr 1.5fr 1.5fr; 
+            background-color: #ff4757; 
+            color: white;
+            padding: 20px;
+            border-radius: 10px 10px 0 0; 
+            font-weight: 500;
+            font-size: 16px;
+            align-items: center;
+            text-align: center;
+        }
+
+        .wishlist-item {
+            display: grid;
+            grid-template-columns: 1.5fr 2fr 1.5fr 1.5fr 1.5fr;
+            background-color: #f4f6f9; 
+            padding: 15px 20px;
+            border-bottom: 1px solid #e0e0e0;
+            align-items: center;
+            text-align: center;
+            font-size: 15px;
+            color: #333;
+        }
+
+        .wishlist-content .wishlist-item:last-child {
+             border-radius: 0 0 10px 10px;
+             border-bottom: none; 
+        }
+
+        .program-img {
+            width: 80px;
+            height: 60px;
+            border-radius: 4px;
+            object-fit: cover;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .add-sub-btn {
+            background-color: #ff4757;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px; 
+            cursor: pointer;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+
+        .add-sub-btn:hover {
+            background-color: #ff6b81;
+        }
+
+        
+        .empty-msg {
+            text-align: center;
+            padding: 40px;
+            color: #777;
+            font-size: 18px;
+            background: #fff;
+            border-radius: 0 0 10px 10px;
+        }
+        .fitness-footer {
+    background-color: #f4f4f4; 
+    padding: 40px 50px 20px;
+    color: #000;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+
+.footer-col {
+    flex: 1;
+    min-width: 150px; 
+    margin: 10px;
+}
+
+.logo-col {
+    flex: 0 0 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-placeholder img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #000; 
+}
+
+.footer-col h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+    color: #e63946; 
+}
+
+.contact-col p {
+    margin-bottom: 10px;
+    font-size: 1rem;
+    line-height: 1.4;
+    color: #333;
+}
+
+.media-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    background-color: #e0e0e0;
+}
+.social-section h4 {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.social-icons a {
+    color: #000;
+    font-size: 1.5rem;
+    transition: transform 0.2s;
+}
+
+.social-icons a:hover {
+    transform: scale(1.1);
+}
+
+/* Bottom Bar */
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.footer-bottom p {
+    margin-bottom: 5px;
+}
+
+.footer-bottom .terms {
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-col {
+        margin-bottom: 30px;
+        width: 100%;
+    }
+    
+    .logo-col {
+        margin-bottom: 20px;
+    }
+}
+.social-icons a img{
+    width: 30px;
+    height: 30px;
+}
+.account-panel {
+    position: absolute;
+    top: 90px;
+    right: 20px;
+    width: 330px;
+    background: #f2c400;
+    padding: 20px;
+    border-radius: 10px;
+    display: none;    
+    z-index: 9999;
+}
+.account-panel li a{
+    color:white
+}
+.account-panel h3 {
+    border-bottom: 2px solid #000;
+    padding-bottom: 10px;
+}
+
+.account-panel ul li {
+    background: black;
+    color: white;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.account-panel ul li a{
+    text-decoration: none;
+}
+
+.bell-icon {
+    width: 40px;
+    cursor: pointer;
+}
+
+.message-box {
+    width: 1250px;
+    padding: 15px;
+    background: #ffffff;
+    border-radius: 12px;
+    
+    box-shadow: 0px 0px 8px rgba(0,0,0,0.15);
+    position: absolute;
+    top: 120px;
+    right: 20px;
+    display: none;   
+    font-family: Arial, sans-serif;
+}
+
+
+    </style>
+
+
+    <h1>Wishlist Section</h1>
+
+    <div class="wishlist-container">
+        <div class="wishlist-header">
+            <div>My Program</div>
+            <div>Names</div>
+            <div>Subscription</div>
+            <div>Start Date</div>
+            <div>Subscription Status</div>
+        </div>
+
+        <div id="wishlist-content" class="wishlist-content">
+        </div>
+    </div>
+<script>
+        let profileBtn = document.getElementById("profileBtn");
+        let accountPanel = document.getElementById("accountPanel");
+
+        profileBtn.onclick = () => {
+            if (accountPanel.style.display === "block") {
+                accountPanel.style.display = "none";
+            } else {
+                accountPanel.style.display = "block";
+            }
+        };
+
+    </script>
+    <script>
+        const storedWishlist = JSON.parse(localStorage.getItem('myFitnessWishlist')) || [];
+        const container = document.getElementById('wishlist-content');
+
+        function renderWishlist() {
+            container.innerHTML = ''; 
+
+            if (storedWishlist.length === 0) {
+                container.innerHTML = `<div class="empty-msg">No items in your wishlist yet. Go back to the Card Page to add some!</div>`;
+                return;
+            }
+
+            storedWishlist.forEach(item => {
+                const row = document.createElement('div');
+                row.className = 'wishlist-item';
+                
+                
+                const imagePath = item.image || item.imagePath || 'https://via.placeholder.com/80x60?text=Program'; 
+                
+                row.innerHTML = `
+                    <div><img src="${imagePath}" class="program-img" alt="${item.name}"></div>
+                    <div>${item.name}</div>
+                    <div>${item.price}</div>
+                    <div>${getDateInFuture()}</div> 
+                    <div><a href="subscriptions.html" style="text-decoration:none;color:#28a745;font-weight:600;"><br>
+                <button class="add-sub-btn" onclick="subscribe('${item.name}')">
+                        Add Subscription</button></div>
+                `;
+                container.appendChild(row);
+            });
+        }
+
+        function getDateInFuture() {
+            return "22 July 2025";
+        }
+
+        function subscribe(name) {
+        }
+
+        renderWishlist();
+    </script>
+<br><br>
+ <footer class="fitness-footer">
+        <div class="footer-content">
+            <div class="footer-col logo-col">
+                <div class="logo-placeholder">
+                    <img src="fitness logo.png" alt="Fitness Center Logo">
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>About Us</h3>
+                <ul>
+                    <li><a href="#">Who We Are</a></li>
+                    <li><a href="#">Our Mission</a></li>
+                    <li><a href="#">How It Works</a></li>
+                    <li><a href="#">Success</a></li>
+                    <li><a href="#">Courses</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Browse</a></li>
+                    <li><a href="#">Packages</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Support</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Feature</h3>
+                <ul>
+                    <li><a href="#">HIIT</a></li>
+                    <li><a href="#">Strength Yoga</a></li>
+                    <li><a href="#">Cardio</a></li>
+                    <li><a href="#">Cycling</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col contact-col">
+                <h3>Contact & Social</h3>
+                <p>123 saik Street, Chennai, TN</p>
+                <p>+91-7867980-688</p>
+                <p>Fitness@Fitnesscenter.com</p>
+            </div>
+
+            <div class="footer-col media-col">
+                <img src="fit.jpg" alt="Gym Equipment" class="footer-img">
+
+                <div class="social-section">
+                    <h4>Follow Us On :</h4>
+                    <div class="social-icons">
+                        <a href="#"><img src="youtube black.png"></a>
+                        <a href="#"><img src="google black.png"></i></a>
+                        <a href="#"><img src="fb black.jpg"></i></a>
+                        <a href="#"><img src="twitter black.png"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Fitness center. All rights reserved.</p>
+            <p class="terms">Terms & Conditions | Privacy Policy</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
